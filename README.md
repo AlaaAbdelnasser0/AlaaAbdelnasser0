@@ -149,7 +149,7 @@ I own the whole product: **database → API → admin dashboard → the screens 
 ## 📊 GitHub Analytics
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/AlaaAbdelnasser0/AlaaAbdelnasser0/main/assets/stats.svg?v=aeb0d91c" width="100%" alt="Stats across all repos, private included" />
+  <img src="https://raw.githubusercontent.com/AlaaAbdelnasser0/AlaaAbdelnasser0/main/assets/stats.svg?v=96f6019d" width="100%" alt="Stats across all repos, private included" />
 </p>
 
 <p align="center">
